@@ -40,16 +40,9 @@ I'm a **Full Stack Developer & UI/UX Designer** based in Pune, India, with **5+ 
 
 ---
 
-### ✍️ Featured Technical Writing & Guides
-* [Building a Portfolio Website with Vanilla JS](https://samarthudgiri.in/)
-* [The Complete Guide to Converting Angular Apps](https://samarthudgiri.in/)
-* [Building Custom Tooltip Components in React](https://samarthudgiri.in/)
-
----
-
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=samarthudgiri-kantar&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=samarthudgiri-kantar&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" /> <br />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samarthudgiri-kantar&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
